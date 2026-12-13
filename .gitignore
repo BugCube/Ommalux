@@ -1,0 +1,52 @@
+# Private diagnostic exports and misplaced workspace folders
+*_[Oo][Dd][Rr]_*
+Ommalux-DiagnosticReports/
+Ommalux-Google/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+local.properties
+key.properties
+keystore.properties
+signing.properties
+secrets.properties
+credentials.json
+client_secret*.json
+service-account*.json
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Local editors, operating systems and temporary files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local Jekyll output and configuration
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/bundle/
+_config.local.yml
+
+# Keep local Android builds out of the public site
+*.apk
+*.aab
+*.apks
