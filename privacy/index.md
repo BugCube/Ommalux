@@ -4,7 +4,7 @@ title: Privacy Policy
 ---
 # Ommalux Privacy Policy
 
-**Last updated 14 November 2026**
+**Last updated 19 December 2026**
 
 ## 1. Who is responsible
 
@@ -46,9 +46,11 @@ Diagnostics processes camera capabilities, control readbacks, stream and recordi
 
 Event logs and acquisition histories are bounded and process-scoped. Local benchmark evidence may persist according to your camera-remembering choice. Exported diagnostic reports contain human-readable information and structured technical evidence, including benchmark results and retained histories.
 
+Ommalux keeps the latest benchmark for each camera model, identified by USB vendor and product IDs. It records progress during testing, including configuration, timing, measurements and available interruption details. Starting another benchmark for that model replaces the previous result, even if the new run is cancelled or interrupted. For remembered cameras, progress stays in private app storage until replaced, removed or cleared. Otherwise, it stays in memory for the current app session only. Camera and combined diagnostic exports include the selected benchmark. Clearing local results does not change files you already exported.
+
 Diagnostic export includes filtering intended to exclude passwords, authentication tokens, sensitive storage paths and unnecessary personal information. Review a report before sharing it. Filenames, user-entered content or attachments may themselves contain identifying information.
 
-Temporary files may remain after interrupted operations or unsuccessful cleanup. Successful export can also create a private cached report copy for later attachment selection.
+Temporary files may remain after interrupted operations or unsuccessful cleanup. After a successful diagnostic export, Ommalux can cache a private copy for email attachments. At startup and after subsequent exports, Ommalux normally keeps up to three copies, including the latest. Copies shared with an email app are protected from this cleanup for 24 hours, so more than three may temporarily remain. Android can clear cached files earlier. This cleanup leaves your original exports untouched.
 
 ## 6. Contact, attachments and camera-database submissions
 
@@ -78,7 +80,11 @@ Where the GDPR applies, processing necessary to perform a contract with you or t
 
 Settings and internally stored profiles remain until removed through available application controls, Android's application-data controls or uninstallation. Clearing application data or uninstalling can also remove locally retained recovery files and pending uploads. Save any files you need first.
 
-Files exported to device folders, document providers, network drives or email remain subject to those destinations' retention and deletion controls. Removing Ommalux does not delete those external copies. Process-scoped event logs and histories reset when the application process restarts.
+Files exported to device folders, document providers, network drives or email remain subject to those destinations' retention and deletion controls. Removing Ommalux does not delete those external copies. The full event log and acquisition histories reset when the application process restarts.
+
+For troubleshooting, Ommalux keeps a separate record of up to 32 recent application, benchmark, USB, camera and stream events in private storage on the device, excluded from Android backup. It can include timestamps, a local process number, app version code, camera vendor and product IDs, stream settings, rejected frame counts and sizes, USB packet statistics, and delays in the user interface. If Android reports that the app stopped responding, Ommalux may read part of the system diagnostic trace on the device to identify thread states and broad categories of activity. Only these summaries appear in diagnostic reports. The local record contains no images, audio, credentials or raw crash traces. On startup, Ommalux reads the preceding record into memory and replaces the stored record with the new session. Clearing app data or uninstalling removes this local record.
+
+On Android 11 and later, Ommalux can also read up to five recent Android exit records for its own process from the past seven days. Android manages these records. Exports that include event history may contain the preceding session details and exit times, reasons and status codes. Ommalux does not automatically send them to the developer.
 
 We retain support correspondence and submitted diagnostic reports for as long as necessary to handle the enquiry and related follow-up. We review completed enquiries monthly and delete their correspondence, attachments and working copies within **90 days after closure**, unless a legal obligation requires longer retention.
 
