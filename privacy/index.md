@@ -28,7 +28,7 @@ The current application has no microphone recording feature and requests no micr
 
 ## 3. Settings, profiles and camera information
 
-Ommalux stores application preferences, camera-profile configurations and, according to your Remember Camera selection, camera preferences and local benchmark evidence in application storage. Camera identification includes information such as manufacturer, product name and USB vendor/product identifiers. Device-camera selection uses the Android camera identifier.
+Ommalux stores application preferences, camera-profile configurations and, according to your *Remember Camera* selection, camera preferences and local benchmark evidence in application storage. Camera identification includes information such as manufacturer, product name and USB vendor/product identifiers. Device-camera selection uses the Android camera identifier.
 
 Locally saved profiles remain on your device until you delete them or remove application data. Exporting a profile creates a separate file in your selected storage destination. Exported files follow that destination's access and retention settings.
 
@@ -42,7 +42,7 @@ If a transfer fails or the network drive is unavailable, files may remain in app
 
 ## 5. Diagnostics and benchmarks
 
-Diagnostics processes camera capabilities, control readbacks, stream and recording configurations, Android manufacturer/model and version, Ommalux version, encoder information, event timestamps and operational results. Camera benchmarks actively test available functions and may create temporary acquisition and storage-test files.
+*Diagnostics* processes camera capabilities, control readbacks, stream and recording configurations, Android manufacturer/model and version, Ommalux version, encoder information, event timestamps and operational results. Camera benchmarks actively test available functions and may create temporary acquisition and storage-test files.
 
 Event logs and acquisition histories are bounded and process-scoped. Local benchmark evidence may persist according to your camera-remembering choice. Exported diagnostic reports contain human-readable information and structured technical evidence, including benchmark results and retained histories.
 
@@ -54,7 +54,7 @@ Temporary files may remain after interrupted operations or unsuccessful cleanup.
 
 ## 6. Contact, attachments and camera-database submissions
 
-The Contact feature opens an email application with your selected subject and optional attachment. The email application receives access to the attachment when you invoke this action. Sending the message is controlled through that application.
+The *Contact* feature opens an email application with your selected subject and optional attachment. The email application receives access to the attachment when you invoke this action. Sending the message is controlled through that application.
 
 Sending an enquiry or diagnostic report is voluntary. We use your email address to respond to your enquiry.
 
@@ -62,7 +62,7 @@ When you email us, we receive the sender information, message and attachments yo
 
 Diagnostic-report attachments are downloaded to the developer’s computer and reviewed personally by the developer. Downloaded reports and working copies are subject to the retention period described below.
 
-If you submit a report for Camera database verification, reviewed technical information may be included in the Global Camera Database distributed with Ommalux and in accompanying developer documentation. This can include camera model and identifiers, tested Android environment, application version, test configurations and outcomes. Sender contact details and unrelated personal content are excluded from published records. Database inclusion requires manual review.
+If you submit a report for *Camera database verification*, reviewed technical information may be included in the *Global Camera Database* distributed with Ommalux and in accompanying developer documentation. This can include camera model and identifiers, tested Android environment, application version, test configurations and outcomes. Sender contact details and unrelated personal content are excluded from published records. Database inclusion requires manual review.
 
 ## 7. Advertising, analytics and external services
 

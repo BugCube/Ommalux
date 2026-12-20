@@ -6,12 +6,12 @@ home: true
 <section class="hero">
   <div class="hero-copy">
     <h1>Your camera.<br>Your imaging workflow.</h1>
-    <p class="lead">Connect a compatible USB microscope or webcam, or use your Android device&#8217;s built-in camera. View the live stream, take photos, record video and capture timelapse sequences in native quality.</p>
-    <div class="actions">
-      <a class="button" href="#beta">Join the Beta</a>
-    </div>
+    <p class="lead">Turn your Android device into a versatile imaging workstation with Ommalux. Connect a compatible USB OTG camera, such as a microscope or ocular camera, a webcam or an inspection endoscope. No USB camera handy, or simply prefer to use your phone or tablet? Capture high-quality photos, videos, and timelapses with your device’s built-in cameras!</p>
   </div>
-  <div class="hero-art"><img src="{{ '/assets/ommalux-icon.png' | relative_url }}" alt="Ommalux app icon" width="360" height="360"></div>
+  <div class="hero-art">
+    <img src="{{ '/assets/ommalux-icon.png' | relative_url }}" alt="Ommalux app icon" width="360" height="360">
+    <a class="button" href="#beta">Join the Beta Test</a>
+  </div>
 </section>
 <section id="screenshots" aria-labelledby="gallery-title" aria-roledescription="carousel">
   <div class="gallery-copy">
@@ -30,7 +30,7 @@ home: true
         <img src="{{ '/assets/screens/live.webp' | relative_url }}" alt="A microscope specimen centered between the stream information and capture controls." width="1080" height="2460" loading="lazy">
       </a>
       <figcaption><strong>Live view</strong>
-        <p>Plug in a compatible USB OTG camera and start imaging! Check your stream settings in the top bar. Use the bottom toolbar to adjust exposure time and gain to control brightness, set white balance for natural colors and fine-tune contrast to bring out subtle details. From the same toolbar, take a photo, record video or start a timelapse.</p>
+        <p>Check key stream and acquisition settings at a glance in the top <em>Info Bar</em>, including resolution, rotation and preview scale. For USB cameras, it also shows the stream format, configured frame rate and exposure setting. Use the bottom <em>Tool Bar</em> to adjust settings and capture images. Keep exposure time, gain and white balance within reach on the <em>Adjust Bar</em> where supported.</p>
       </figcaption>
     </figure>
     <figure>
@@ -38,7 +38,7 @@ home: true
         <img src="{{ '/assets/screens/overlays.webp' | relative_url }}" alt="Four overlays surround the live microscope image, one in each corner." width="1080" height="2460" loading="lazy">
       </a>
       <figcaption><strong>Live overlays</strong>
-        <p>Compare your last photo with the live view using Photo Review. Check exposure with the Histogram and fine-tune focus by comparing current and peak sharpness in Focus Finder. Use the Alignment Overlay to center the specimen with a crosshair or frame it with a 2×2 or 3×3 grid.</p>
+        <p>The <em>Photo Review Overlay</em> shows your last shot alongside the live view. Check exposure with the <em>Histogram Overlay</em> and compare current and peak sharpness with the <em>Focus Finder Overlay</em>. Use the <em>Alignment Overlay</em> to frame your subject with a crosshair or a 2×2 or 3×3 grid.</p>
       </figcaption>
     </figure>
     <figure>
@@ -46,7 +46,8 @@ home: true
         <img src="{{ '/assets/screens/zoom.webp' | relative_url }}" alt="A magnified view of the specimen at 100% zoom." width="1080" height="2460" loading="lazy">
       </a>
       <figcaption><strong>Digital zoom</strong>
-        <p>Pinch to zoom and drag to explore the fine detail of your specimen or sample. Keep track of when and how you captured each image with optional metadata, including the capture time and camera name. Save your images and metadata together on your Android device or on a network drive (NAS) via SMB.</p>
+        <p>Pinch to zoom and drag to inspect your sample. Preview zoom leaves the framing of saved images unchanged.</p>
+        <p>Save captures on your device or to a network drive via SMB. An optional metadata file records details such as capture time and camera name.</p>
       </figcaption>
     </figure>
     <figure>
@@ -54,8 +55,8 @@ home: true
         <img src="{{ '/assets/screens/sample.webp' | relative_url }}" alt="A green circular cross-section with a dark inner ring against a pale background." width="1920" height="1080" loading="lazy">
       </a>
       <figcaption><strong>Sample photo</strong>
-        <p>Capture photos and timelapse images at the native resolution of your selected camera mode. Save them as lossless PNG or TIF, processed JPEG or camera-original JPEG. Record video in MP4 or AVI, with camera-original H.264 available in MP4 on compatible cameras.</p>
-        <p>The example photo shows a cross section of a Lily of the Valley stem (click or tap the photo to view it at full size).</p>
+        <p>Save photos and timelapse frames as PNG, TIF or JPEG. Record video in MP4 or AVI. With compatible USB streams, save JPEG frames from MJPEG or record H.264 video in MP4 without recompression.</p>
+        <p>This photo shows a cross section of a lily of the valley stem. Click or tap the photo to view it at full size.</p>
       </figcaption>
     </figure>
     <figure>
@@ -63,7 +64,8 @@ home: true
         <img src="{{ '/assets/screens/settings.webp' | relative_url }}" alt="Acquisition Settings for a NexiGo N930AF FHD Webcam." width="1080" height="2460" loading="lazy">
       </a>
       <figcaption><strong>Acquisition settings</strong>
-        <p>Set the stream format, resolution and frame rate for your experiment. Select <em>Remember this camera</em> to keep your preferences for the next time you connect that camera. Save different setups as camera profiles and switch between them as needed. Use the Timelapse-to-Video Converter to turn a sequence of images into a video.</p>
+        <p>Build a repeatable imaging workflow with camera profiles. Choose a USB stream format, resolution and frame rate. Select <em>Remember this camera</em> to reuse settings when you reconnect, or save a profile for each microscope setup.</p>
+        <p>Capture images at set intervals. Use the <em>Timelapse-to-Video Converter</em> to create a video at your chosen playback speed and keep the original frames.</p>
       </figcaption>
     </figure>
     <figure>
@@ -71,7 +73,7 @@ home: true
         <img src="{{ '/assets/screens/diagnostics.webp' | relative_url }}" alt="The Diagnostics screen with paired verification marks in the stream capabilities matrix." width="1080" height="2460" loading="lazy">
       </a>
       <figcaption><strong>Camera diagnostics</strong>
-        <p>Run a benchmark to test stream modes, camera controls and recording formats. Each pair of checks compares your device’s result in the Local Camera Database with a reviewed result for the same model in the built-in Global Camera Database. Use About &amp; Contact to send feedback to the development team, report bugs or request new features.</p>
+        <p>Test USB stream modes, controls and recording formats on your device. View your results in the <em>Local Camera Database</em> and compare them with reviewed results in the <em>Global Camera Database</em> when available.</p>
       </figcaption>
     </figure>
   </div>
@@ -79,16 +81,15 @@ home: true
 <script defer src="{{ '/assets/showcase.js' | relative_url }}"></script>
 <section id="beta" aria-labelledby="beta-title">
   <h2 id="beta-title">Join the Beta</h2>
-  <p>Help us test Ommalux with your Android device and camera. Use the same Google account for both steps and in the Play Store.</p>
+  <p>Help test Ommalux with your Android device and camera. Use the same Google account for the Ommalux group, the closed test and the Play Store.</p>
   <ol>
-    <li><a class="button" href="https://groups.google.com/g/ommalux" target="_blank" rel="noopener noreferrer">1. Join the Google Group ↗</a>
-      <p>Join the Ommalux group, then return here for step 2.</p></li>
-    <li><a class="button" href="https://play.google.com/apps/testing/org.ommalux.camera" target="_blank" rel="noopener noreferrer">2. Become a tester on Google Play ↗</a>
-      <p>Opt in, then follow the Play Store link to install or update Ommalux.</p></li>
+    <li><a class="button" href="https://groups.google.com/g/ommalux" target="_blank" rel="noopener noreferrer">1. Join the Ommalux Google Group&nbsp;↗</a></li>
+    <li><a class="button" href="https://play.google.com/apps/testing/org.ommalux.camera" target="_blank" rel="noopener noreferrer">2. Join the closed test on Google Play&nbsp;↗</a></li>
   </ol>
-  <p>Already an internal tester? Leave the internal test before joining the closed beta. Send feedback through <strong>About &amp; Contact</strong> in Ommalux.</p>
+  <p>After you opt in, follow the Play Store link to install or update Ommalux.</p>
+  <p>Use <em>About &amp; Contact</em> in Ommalux to report a bug, suggest a feature or share your experience with a camera. You can also email <a href="mailto:gps@bugcube.de">gps@bugcube.de</a>.</p>
 </section>
 <section class="compatibility">
   <h2>Compatibility</h2>
-  <p>Requires Android 8.0 or later. USB camera operation requires USB host/OTG support and a compatible UVC camera. Controls, resolutions, frame rates, recording formats and hardware encoding depend on the camera and Android device. Benchmark results describe the tested configurations.</p>
+  <p>Ommalux requires Android 8.0 or later. USB capture needs a UVC camera and USB host support (OTG). Controls, resolutions, frame rates and formats vary by camera and device. Benchmarks cover only the configurations tested.</p>
 </section>
