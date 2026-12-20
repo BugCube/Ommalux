@@ -2,38 +2,93 @@
 layout: default
 home: true
 ---
+<link rel="stylesheet" href="{{ '/assets/showcase.css' | relative_url }}">
 <section class="hero">
-  <div class="hero-copy"><h1>Your camera.<br>Your imaging workflow.</h1><p class="lead">Live viewing, photo, video and timelapse acquisition for compatible USB and built-in Android cameras.</p><div class="actions"><a class="button" href="https://play.google.com/store/apps/dev?id=5121438895701650186&amp;hl=en">Wacholder on Google Play</a><a class="text-link" href="https://github.com/BugCube">BugCube on GitHub <span aria-hidden="true">↗</span></a></div></div>
+  <div class="hero-copy">
+    <h1>Your camera.<br>Your imaging workflow.</h1>
+    <p class="lead">Connect a compatible USB microscope or webcam, or use your Android device&#8217;s built-in camera. View the live stream, take photos, record video and capture timelapse sequences in native quality.</p>
+    <div class="actions">
+      <a class="button" href="#beta">Join the Beta</a>
+    </div>
+  </div>
   <div class="hero-art"><img src="{{ '/assets/ommalux-icon.png' | relative_url }}" alt="Ommalux app icon" width="360" height="360"></div>
 </section>
-<section class="description" aria-labelledby="description-title">
-  <h2 id="description-title">About Ommalux</h2>
-  <p>Ommalux brings live camera viewing, image acquisition and camera diagnostics to Android. Connect a compatible USB UVC camera, including a microscope or webcam, and configure your imaging workflow in one place. Optional Device Camera Fallback lets you use a supported built-in camera when a USB camera is unavailable.</p>
-  <div class="features">
-    <article>
-      <h2>Photo, Video and Timelapse</h2>
-      <p>Capture individual photos, record video or acquire timed image sequences. Choose PNG, TIF or JPEG for photos and supported MP4 or AVI options for video. Camera-original JPEG and H.264 MP4 preserve the camera&#x27;s compressed output where supported. A lossy compression stage indicator helps explain the selected acquisition path.</p>
-    </article>
-    <article>
-      <h2>Camera Controls</h2>
-      <p>Adjust the controls your camera provides, including exposure, gain, focus, zoom, white balance and image adjustments. Assign supported controls to the live Adjust bar and save camera profiles for repeatable configurations. Available controls differ between USB and built-in cameras.</p>
-    </article>
-    <article>
-      <h2>Preview and Alignment</h2>
-      <p>Use digital zoom and alignment overlays, including central crosshairs and composition grids. Preview overlays are excluded from saved images and videos. Choose from multiple interface styles, including Standard Metallic Blue.</p>
-    </article>
-    <article>
-      <h2>Storage and Workflow</h2>
-      <p>Save acquisitions to device storage, a selected folder or a configured SMB network destination. Convert existing timelapse image sequences into video with the built-in converter.</p>
-    </article>
-    <article>
-      <h2>Diagnostics and Benchmarks</h2>
-      <p>Inspect advertised stream modes, camera controls and recording compatibility. Run a benchmark to assess supported acquisition options and review local results alongside the bundled, reviewed camera database. Troubleshooting summaries and exportable diagnostics reports help investigate errors and warnings.</p>
-    </article>
+<section id="screenshots" aria-labelledby="gallery-title" aria-roledescription="carousel">
+  <div class="gallery-copy">
+    <h2 id="gallery-title">Ommalux on Android</h2>
+    <div class="gallery-controls" hidden>
+      <button type="button" aria-label="Previous screenshot">←</button>
+      <span class="lead" aria-live="polite" aria-atomic="true"></span>
+      <button type="button" aria-label="Next screenshot">→</button>
+    </div>
+    <div class="thumbnails" aria-label="Choose a screenshot" role="group"></div>
+    <div class="slide-description lead" aria-live="polite" aria-atomic="true" hidden></div>
   </div>
-  <section class="compatibility">
-    <h2>Compatibility</h2>
-    <p>Requires Android 8.0 or later. USB camera operation requires USB host/OTG support and a compatible UVC camera. Controls, resolutions, frame rates, recording formats and hardware encoding depend on the camera and Android device. Benchmark results describe the tested configurations.</p>
-  </section>
-  <p>Developed by Wacholder.</p>
+  <div class="screens">
+    <figure>
+      <a href="{{ '/assets/screens/live.webp' | relative_url }}" aria-label="Open live view at full size">
+        <img src="{{ '/assets/screens/live.webp' | relative_url }}" alt="A microscope specimen centered between the stream information and capture controls." width="1080" height="2460" loading="lazy">
+      </a>
+      <figcaption><strong>Live view</strong>
+        <p>Plug in a compatible USB OTG camera and start imaging! Check your stream settings in the top bar. Use the bottom toolbar to adjust exposure time and gain to control brightness, set white balance for natural colors and fine-tune contrast to bring out subtle details. From the same toolbar, take a photo, record video or start a timelapse.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/assets/screens/overlays.webp' | relative_url }}" aria-label="Open live overlays at full size">
+        <img src="{{ '/assets/screens/overlays.webp' | relative_url }}" alt="Four overlays surround the live microscope image, one in each corner." width="1080" height="2460" loading="lazy">
+      </a>
+      <figcaption><strong>Live overlays</strong>
+        <p>Compare your last photo with the live view using Photo Review. Check exposure with the Histogram and fine-tune focus by comparing current and peak sharpness in Focus Finder. Use the Alignment Overlay to center the specimen with a crosshair or frame it with a 2×2 or 3×3 grid.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/assets/screens/zoom.webp' | relative_url }}" aria-label="Open digital zoom at full size">
+        <img src="{{ '/assets/screens/zoom.webp' | relative_url }}" alt="A magnified view of the specimen at 100% zoom." width="1080" height="2460" loading="lazy">
+      </a>
+      <figcaption><strong>Digital zoom</strong>
+        <p>Pinch to zoom and drag to explore the fine detail of your specimen or sample. Keep track of when and how you captured each image with optional metadata, including the capture time and camera name. Save your images and metadata together on your Android device or on a network drive (NAS) via SMB.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/assets/screens/sample.webp' | relative_url }}" aria-label="Open sample photo at full size">
+        <img src="{{ '/assets/screens/sample.webp' | relative_url }}" alt="A green circular cross-section with a dark inner ring against a pale background." width="1920" height="1080" loading="lazy">
+      </a>
+      <figcaption><strong>Sample photo</strong>
+        <p>Capture photos and timelapse images at the native resolution of your selected camera mode. Save them as lossless PNG or TIF, processed JPEG or camera-original JPEG. Record video in MP4 or AVI, with camera-original H.264 available in MP4 on compatible cameras.</p>
+        <p>The example photo shows a cross section of a Lily of the Valley stem (click or tap the photo to view it at full size).</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/assets/screens/settings.webp' | relative_url }}" aria-label="Open acquisition settings at full size">
+        <img src="{{ '/assets/screens/settings.webp' | relative_url }}" alt="Acquisition Settings for a NexiGo N930AF FHD Webcam." width="1080" height="2460" loading="lazy">
+      </a>
+      <figcaption><strong>Acquisition settings</strong>
+        <p>Set the stream format, resolution and frame rate for your experiment. Select <em>Remember this camera</em> to keep your preferences for the next time you connect that camera. Save different setups as camera profiles and switch between them as needed. Use the Timelapse-to-Video Converter to turn a sequence of images into a video.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/assets/screens/diagnostics.webp' | relative_url }}" aria-label="Open camera diagnostics at full size">
+        <img src="{{ '/assets/screens/diagnostics.webp' | relative_url }}" alt="The Diagnostics screen with paired verification marks in the stream capabilities matrix." width="1080" height="2460" loading="lazy">
+      </a>
+      <figcaption><strong>Camera diagnostics</strong>
+        <p>Run a benchmark to test stream modes, camera controls and recording formats. Each pair of checks compares your device’s result in the Local Camera Database with a reviewed result for the same model in the built-in Global Camera Database. Use About &amp; Contact to send feedback to the development team, report bugs or request new features.</p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+<script defer src="{{ '/assets/showcase.js' | relative_url }}"></script>
+<section id="beta" aria-labelledby="beta-title">
+  <h2 id="beta-title">Join the Beta</h2>
+  <p>Help us test Ommalux with your Android device and camera. Use the same Google account for both steps and in the Play Store.</p>
+  <ol>
+    <li><a class="button" href="https://groups.google.com/g/ommalux" target="_blank" rel="noopener noreferrer">1. Join the Google Group ↗</a>
+      <p>Join the Ommalux group, then return here for step 2.</p></li>
+    <li><a class="button" href="https://play.google.com/apps/testing/org.ommalux.camera" target="_blank" rel="noopener noreferrer">2. Become a tester on Google Play ↗</a>
+      <p>Opt in, then follow the Play Store link to install or update Ommalux.</p></li>
+  </ol>
+  <p>Already an internal tester? Leave the internal test before joining the closed beta. Send feedback through <strong>About &amp; Contact</strong> in Ommalux.</p>
+</section>
+<section class="compatibility">
+  <h2>Compatibility</h2>
+  <p>Requires Android 8.0 or later. USB camera operation requires USB host/OTG support and a compatible UVC camera. Controls, resolutions, frame rates, recording formats and hardware encoding depend on the camera and Android device. Benchmark results describe the tested configurations.</p>
 </section>

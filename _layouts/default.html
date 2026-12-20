@@ -13,9 +13,12 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/ommalux-icon.png' | relative_url }}" width="42" height="42" alt=""><span>Ommalux</span></a>
-    <nav aria-label="Main navigation"><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a><a href="{{ '/impressum/' | relative_url }}">Imprint</a></nav>
+    <span class="byline">By Wacholder<img src="{{ '/assets/wacholder.png' | relative_url }}" width="42" height="42" alt=""></span>
   </header>
   <main id="main" class="wrap {% unless page.home %}document{% endunless %}">{{ content }}</main>
-  <footer class="site-footer wrap"><span>Ommalux · by Wacholder</span><nav aria-label="Footer navigation"><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a><a href="{{ '/impressum/' | relative_url }}">Imprint</a><a href="{{ '/open-source/' | relative_url }}">Open-source Software</a><a href="https://github.com/BugCube">BugCube on GitHub</a></nav></footer>
+  <footer class="site-footer wrap">
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/ommalux-icon.png' | relative_url }}" width="42" height="42" alt=""><span>Ommalux</span></a>
+    <nav aria-label="Footer navigation"><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a><a href="{{ '/impressum/' | relative_url }}">Imprint</a><a href="{{ '/open-source/' | relative_url }}">Open-source Software</a><a href="https://play.google.com/store/apps/dev?id=5121438895701650186&amp;hl=en">Wacholder on Google Play</a><a href="https://github.com/BugCube">BugCube on GitHub</a></nav>
+  </footer>
 </body>
 </html>
