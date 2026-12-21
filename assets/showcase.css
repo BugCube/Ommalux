@@ -110,7 +110,7 @@
 }
 #beta .button { width: 100%; text-align: center; text-wrap: balance; }
 #beta p { margin: 0; max-width: 76ch; }
-#beta > p:last-child { margin-top: 12px; font-size: 15px; color: var(--accent); }
+#beta > p:last-child { max-width: none; margin-top: 12px; font-size: 14px; color: var(--accent); }
 @media (max-width: 800px) {
   #screenshots, #beta ol { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .enhanced .screens { height: auto; }

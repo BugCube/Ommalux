@@ -27,6 +27,12 @@ body {
   font:17px/1.65 "Segoe UI",Roboto,Arial,sans-serif;
 }
 
+/* Use bold rather than italics for inline emphasis throughout the website. */
+em,i {
+  font-style:normal;
+  font-weight:700;
+}
+
 a {
   color:var(--accent);
   text-underline-offset:4px;
