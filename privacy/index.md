@@ -4,7 +4,7 @@ title: Privacy Policy
 ---
 # Ommalux Privacy Policy
 
-**Last updated 19 December 2026**
+**Last updated 22 December 2026**
 
 ## 1. Who is responsible
 
@@ -69,6 +69,10 @@ If you submit a report for *Camera database verification*, reviewed technical in
 The current build contains no integrated advertising, behavioral analytics or automatic developer crash-reporting service. It has no active account sign-in, subscription-purchase or Google Drive authorization flow. The policy will be updated if data handling changes when such functionality is introduced.
 
 Opening external links, using document providers and invoking an email application involves those services and their privacy policies. Google Play and Android may independently process installation, purchase or platform diagnostic information under their own policies and your device settings.
+
+### Application updates
+
+When installed through Google Play, versions of Ommalux with the update notification feature automatically check for updates when you open the app or return to it from the background. Google Play may process technical device information, the installed application version and a list of installed Ommalux modules and asset packs to determine whether an update is available and estimate its size. This check sends no images, recordings, camera settings or diagnostic reports. Google Play handles this information under [Google’s Privacy Policy](https://policies.google.com/privacy).
 
 ## 8. Purposes and legal grounds
 
